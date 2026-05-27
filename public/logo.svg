@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 450">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDEBD0" />
+      <stop offset="50%" stop-color="#F4D03F" />
+      <stop offset="100%" stop-color="#B7950B" />
+    </linearGradient>
+    <linearGradient id="shieldInner" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FEF9E7" />
+      <stop offset="100%" stop-color="#F9E79F" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Shield -->
+  <path d="M 50 50 L 350 50 C 350 250, 280 400, 200 430 C 120 400, 50 250, 50 50 Z" fill="url(#shieldGrad)" filter="url(#shadow)"/>
+  
+  <!-- Inner Shield -->
+  <path d="M 70 70 L 330 70 C 330 240, 270 370, 200 400 C 130 370, 70 240, 70 70 Z" fill="url(#shieldInner)"/>
+
+  <!-- Trident Main Stem -->
+  <path d="M 200 80 L 200 380" stroke="#C0392B" stroke-width="16" stroke-linecap="round"/>
+  
+  <!-- Trident U-Shape -->
+  <path d="M 120 150 C 120 230, 280 230, 280 150" fill="none" stroke="#C0392B" stroke-width="16" stroke-linecap="round"/>
+  
+  <!-- Trident Spikes -->
+  <path d="M 120 150 L 105 120 L 135 120 Z" fill="#C0392B"/>
+  <path d="M 280 150 L 265 120 L 295 120 Z" fill="#C0392B"/>
+  <path d="M 200 80 L 180 120 L 220 120 Z" fill="#C0392B"/>
+
+  <!-- Left: Scales of Justice -->
+  <g transform="translate(100, 230)">
+    <line x1="0" y1="0" x2="60" y2="0" stroke="#2C3E50" stroke-width="4"/>
+    <line x1="30" y1="-20" x2="30" y2="70" stroke="#2C3E50" stroke-width="4"/>
+    
+    <!-- Left Pan -->
+    <path d="M -15 40 Q 0 60 15 40 Z" fill="#2C3E50"/>
+    <line x1="0" y1="0" x2="-15" y2="40" stroke="#2C3E50" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="15" y2="40" stroke="#2C3E50" stroke-width="1.5"/>
+    
+    <!-- Right Pan -->
+    <path d="M 45 40 Q 60 60 75 40 Z" fill="#2C3E50"/>
+    <line x1="60" y1="0" x2="45" y2="40" stroke="#2C3E50" stroke-width="1.5"/>
+    <line x1="60" y1="0" x2="75" y2="40" stroke="#2C3E50" stroke-width="1.5"/>
+  </g>
+
+  <!-- Right: Open Book -->
+  <g transform="translate(240, 240)">
+    <path d="M 0 50 C 0 50, -20 50, -35 40 L -35 0 C -20 10, 0 10, 0 10 Z" fill="#FFFFFF" stroke="#34495E" stroke-width="3"/>
+    <path d="M 0 50 C 0 50, 20 50, 35 40 L 35 0 C 20 10, 0 10, 0 10 Z" fill="#FFFFFF" stroke="#34495E" stroke-width="3"/>
+    <!-- Book lines left -->
+    <line x1="-30" y1="12" x2="-5" y2="18" stroke="#7F8C8D" stroke-width="2"/>
+    <line x1="-30" y1="22" x2="-5" y2="28" stroke="#7F8C8D" stroke-width="2"/>
+    <line x1="-30" y1="32" x2="-5" y2="38" stroke="#7F8C8D" stroke-width="2"/>
+    <!-- Book lines right -->
+    <line x1="30" y1="12" x2="5" y2="18" stroke="#7F8C8D" stroke-width="2"/>
+    <line x1="30" y1="22" x2="5" y2="28" stroke="#7F8C8D" stroke-width="2"/>
+    <line x1="30" y1="32" x2="5" y2="38" stroke="#7F8C8D" stroke-width="2"/>
+  </g>
+</svg>
